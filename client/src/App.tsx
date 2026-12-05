@@ -9,6 +9,7 @@ import {ConfigRoot} from "./api"
 import {ConnectionState} from "./GameSocket"
 import {toast, ToastContainer} from "react-toastify"
 import ChatView from "./components/ChatView"
+import  "@catppuccin/palette/css/catppuccin.css";
 import "react-toastify/dist/ReactToastify.css";
 import "./components/App.scss";
 import { getPreferredTheme } from "./components/ThemeToggle";
