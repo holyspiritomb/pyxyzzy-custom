@@ -1,7 +1,7 @@
 import logging
 import sys
 from argparse import ArgumentParser
-from asyncio import get_event_loop
+from asyncio import new_event_loop
 from signal import SIGTERM, SIGINT
 
 from pyxyzzy import APP_NAME, MODULE_NAME, config
@@ -23,7 +23,7 @@ if config.debug:
     logging.getLogger("websockets").setLevel(logging.INFO)
     logging.getLogger("peewee").setLevel(logging.INFO)
 
-loop = get_event_loop()
+loop = new_event_loop()
 stop_server = loop.create_future()
 
 try:

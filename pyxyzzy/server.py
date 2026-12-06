@@ -69,7 +69,7 @@ def require_host(method):
 
 
 def connection_factory(server: GameServer):
-    async def handler(websocket: WebSocketServerProtocol, _path: str) -> None:
+    async def handler(websocket: WebSocketServerProtocol) -> None:
         await WebSocketGameConnection(websocket, server).handler()
 
     return handler
@@ -408,7 +408,6 @@ class WebSocketGameConnection(GameConnection):
             self.client_disconnected()
 
     async def send_json_to_client(self, data: dict, *, close: bool = False):
-        if self.websocket.open:
-            await self.websocket.send(json.dumps(data))
-            if close:
-                await self.websocket.close()
+        await self.websocket.send(json.dumps(data))
+        if close:
+            await self.websocket.close()
