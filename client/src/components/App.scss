@@ -110,8 +110,8 @@ button {
 input{
   border: var(--button-border);
   border-color: var(--button-border-color);
-  background-color: var(--button-bg-color);
   background: var(--button-bg);
+  background-color: var(--button-bg-color);
   accent-color: var(--accent);
   border-radius: var(--button-border-radius);
 }

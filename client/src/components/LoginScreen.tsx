@@ -4,6 +4,7 @@ import ExternalLink from "./ExternalLink"
 import {useMounted} from "../utils"
 import {AppStateContext, ConfigContext} from "./contexts"
 import ThemeButton from "./ThemeToggle"
+import "7.css/dist/7.scoped.css"
 
 const LoginScreen = () => {
   const config = useContext(ConfigContext)!
@@ -99,25 +100,27 @@ const LoginScreen = () => {
         <button type="submit" disabled={!canSubmit}>Play</button>
       </form>
       <div
-        role="tooltip"
-        id="error-tooltip"
-        className="is-bottom"
-        hidden={name.length == 0 || nameProblems.length == 0} >
-        {nameProblemList}
+        className="win7"
+      >
+        <div
+          role="tooltip"
+          id="error-tooltip"
+          className="is-bottom"
+          hidden={name.length == 0 || nameProblems.length == 0} >
+          {nameProblemList}
+        </div>
       </div>
       {/*{nameProblemList}*/}
       <div className="legal">
-        <ThemeButton />
-        <br />
-        <p>pyXyzzy is a clone of <ExternalLink href="https://www.cardsagainsthumanity.com/">Cards Against Humanity
-        </ExternalLink> and uses its cards and rules, available under
-        the <ExternalLink href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0
-        </ExternalLink> license. The source code is available
-        on <ExternalLink href="https://codeberg.org/holyspiritomb/pyxyzzy/">Codeberg</ExternalLink> (built from <ExternalLink href={commitUrl}>commit</ExternalLink>) and licensed under
-        the <ExternalLink href="https://opensource.org/licenses/MIT">MIT license</ExternalLink>.
-        <br/>
-        Built: {BUILD_DATE}
+        <p>
+          <ThemeButton />
         </p>
+
+        <p>
+          pyXyzzy is a clone of <ExternalLink href="https://www.cardsagainsthumanity.com/">Cards Against Humanity</ExternalLink> and uses its cards and rules, available under the <ExternalLink href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</ExternalLink> license. The source code is available on <ExternalLink href="https://codeberg.org/holyspiritomb/pyxyzzy/">Codeberg</ExternalLink> (built from <ExternalLink href={commitUrl}>{GIT_COMMIT_HASH}</ExternalLink>) and licensed under the <ExternalLink href="https://opensource.org/licenses/MIT">MIT license</ExternalLink>.
+        </p>
+
+        <p>Built: {BUILD_DATE}</p>
       </div>
     </div>
   )

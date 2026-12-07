@@ -23,6 +23,8 @@ export default defineConfig({
     "scss/at-mixin-argumentless-call-parentheses": null,
     "selector-max-id": null,
     "length-zero-no-unit": null,
+    "hue-degree-notation": "number",
+    "lightness-notation": "number",
     "no-descending-specificity": null,
     "color-named": null,
     "no-duplicate-selectors": null,

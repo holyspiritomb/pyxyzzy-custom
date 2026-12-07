@@ -7,8 +7,8 @@
   align-items: stretch;
   margin-top: 0.25rem;
   margin-bottom: 0.25rem;
-  background-color: var(--table-bg-color);
   background: var(--table-bg);
+  background-color: var(--table-bg-color);
 
   &:has(.players-3),
   &:has(.players-4) {
@@ -23,8 +23,8 @@
     padding: 0.4rem;
     border: var(--player-border);
     min-width: 9.5ch;
-    background-color: var(--player-bg-color);
     background: var(--player-bg);
+    background-color: var(--player-bg-color);
 
     border-radius: 10px;
     // max-width: calc(24vw - 0.25rem);
@@ -75,8 +75,8 @@
       }
     }
     &.winner {
-      background-color: var(--winner-player-bg-color);
       background: var(--winner-player-bg);
+      background-color: var(--winner-player-bg-color);
       .name div::after {
         display: inline;
         content: ' \1f451';

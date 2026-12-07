@@ -27,15 +27,15 @@ $connectingTxt: oklch(1 0 0);
   --toastify-color-dark: var(--rp-base);
   --toastify-color-light: oklch(1 0 0);
   --rainbow-gradient:
-      linear-gradient(
-        180deg,
-        #4cd964,
-        #5ac8fa,
-        #007aff,
-        #34aadc,
-        #5856d6,
-        #ff2d55
-      );
+    linear-gradient(
+      180deg,
+      #4cd964,
+      #5ac8fa,
+      #007aff,
+      #34aadc,
+      #5856d6,
+      #ff2d55
+    );
   --toastify-color-progress-light:
     linear-gradient(
       to right,
@@ -107,7 +107,7 @@ $connectingTxt: oklch(1 0 0);
 
 /* @include my-color-mode() { */
 :root, [data-bs-theme="light"] {
-  --accent: oklch(0.69 0.1294 234.9);
+  --accent: var(--ctp-latte-lavender);
   --accent-darker: oklch(from var(--accent) calc(l - 0.2) c h);
   --accent-lighter: oklch(from var(--accent) calc(l + 0.1) c h);
   --accent-lightest: oklch(from var(--accent) calc(l + 0.2) calc(c - 0.05) h);
@@ -182,7 +182,7 @@ $connectingTxt: oklch(1 0 0);
 }
 [data-bs-theme="dark"] {
   color-scheme:dark;
-  --accent:oklch(0.699 0.156 4.1);
+  --accent: var(--rp-moon-love);
   --accent-darker: oklch(from var(--accent) l c h / 20%);
   --active-white-card-bg: var(--accent);
   --active-white-card-group-bg: var(--rp-iris);
@@ -282,5 +282,3 @@ $connectingTxt: oklch(1 0 0);
     // z-index: $zindex-sticky;
   }
 }
-
-@include meta.load-css('pkg:7.css/dist/gui/balloon.css');
