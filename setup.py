@@ -22,7 +22,7 @@ setup(
     author=__author__,
     license="GPL",
     url=__url__,
-    packages=["pyxyzzy"],
+    packages=["pyxyzzy", "pyxyzzy.utils"],
     entry_points={
         "console_scripts": [
             "pyxyzzy-server = pyxyzzy.__main__:main"
